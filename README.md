@@ -1,6 +1,6 @@
 <h1 align="center">Merhaba, ben Arda 👋</h1>
 
-<h3 align="center">JavaScript Geliştiricisi • React & Node.js • Discord Bot Geliştirme 🚀</h3>
+<h3 align="center">JavaScript Geliştiricisi • React & Node.js</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Ardaa82&color=5865F2&style=flat-square&label=Profil+Görüntülenme" alt="profil görüntülenme" />
@@ -12,7 +12,6 @@
 ### 👨‍💻 Hakkımda
 
 - 🔭 Şu an **React** ve **Node.js** üzerinde çalışıyorum
-- 🤖 **Discord botları** geliştiriyorum
 - 🌐 Modern ve sade web arayüzleri yapmayı seviyorum
 - 🌱 Her gün biraz daha iyi bir geliştirici olmaya çalışıyorum
 - 📍 Türkiye
