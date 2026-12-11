@@ -4,7 +4,6 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Ardaa82&color=5865F2&style=flat-square&label=Profil+Görüntülenme" alt="profil görüntülenme" />
-  <img src="https://img.shields.io/github/followers/Ardaa82?style=flat-square&logo=github&color=5865F2&label=Takipçi" alt="takipçi" />
 </p>
 
 ---
