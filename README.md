@@ -39,15 +39,6 @@
 | [🛡️ Discord-Moderation-Bot](https://github.com/Ardaa82/Discord-Moderation-Bot) | Discord sunucuları için moderasyon botu | `JavaScript` `Discord.js` |
 | [🌐 ardaa-tr](https://github.com/Ardaa82/ardaa-tr) | React ile geliştirilmiş web sitesi şablonu | `JavaScript` `React` |
 
----
-
-### 📊 GitHub Aktivitem
-
-<p>
-  <img src="https://img.shields.io/github/stars/Ardaa82/ardaa-tr?style=for-the-badge&logo=github&label=ardaa-tr+yıldız&color=5865F2" />
-  <img src="https://img.shields.io/github/stars/Ardaa82/Discord-Moderation-Bot?style=for-the-badge&logo=github&label=Bot+yıldız&color=5865F2" />
-  <img src="https://img.shields.io/github/last-commit/Ardaa82/Discord-Moderation-Bot?style=for-the-badge&logo=git&label=Son+commit&color=339933" />
-</p>
 
 ---
 
